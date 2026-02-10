@@ -106,26 +106,26 @@ Examples:
     
     cmd.extend(cmd_args)
     
-    print(f"📄 PDF: {args.pdf}")
-    print(f"🆔 Doc ID: {args.doc_id}")
-    print(f"📋 Script: {script}")
+    print(f" PDF: {args.pdf}")
+    print(f" Doc ID: {args.doc_id}")
+    print(f"Script: {script}")
     if args.pages:
-        print(f"📑 Pages: {args.pages}")
+        print(f" Pages: {args.pages}")
     print(f"{'='*60}\n")
     
     # Execute
     try:
         result = subprocess.run(cmd, check=True)
         if result.returncode == 0:
-            print(f"\n✅ {args.mode.capitalize()} ingestion completed successfully!")
+            print(f"\n {args.mode.capitalize()} ingestion completed successfully!")
         else:
-            print(f"\n❌ Ingestion failed with exit code {result.returncode}")
+            print(f"\n Ingestion failed with exit code {result.returncode}")
             sys.exit(result.returncode)
     except FileNotFoundError:
-        print(f"❌ Ingestion script not found: {script}")
+        print(f" Ingestion script not found: {script}")
         sys.exit(1)
     except subprocess.CalledProcessError as e:
-        print(f"❌ Ingestion failed: {e}")
+        print(f" Ingestion failed: {e}")
         sys.exit(e.returncode)
 
 if __name__ == "__main__":
