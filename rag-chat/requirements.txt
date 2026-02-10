@@ -1,0 +1,27 @@
+# Core Dependencies
+streamlit
+openai
+supabase
+python-dotenv
+langchain
+langchain-openai
+
+# PDF Processing
+pypdf
+PyPDF2
+pdf2image
+Pillow
+
+# Text Processing & Embeddings
+chromadb>=0.4.18
+sentence-transformers>=2.2.2
+tiktoken>=0.5.1
+
+# Data & Utilities
+numpy
+pandas
+tqd
+
+# Optional: Image Processing Enhancements
+# pip install opencv-python-headless  # For advanced image processing
+# pip install pytesseract             # For OCR text extraction
